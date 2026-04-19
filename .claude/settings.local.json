@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Read(//c/Users/willi/OneDrive/Desktop/Pootifólio William John Dias/**)",
+      "Bash(gh --version)",
+      "Bash(vercel --version)"
+    ]
+  }
+}
